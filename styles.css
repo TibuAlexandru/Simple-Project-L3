@@ -72,3 +72,54 @@ footer {
     bottom: 0;
     width: 100%;
 }
+
+#gallery {
+    padding: 20px;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+    #gallery h2 {
+        font-size: 2rem;
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+.gallery-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Two columns */
+    gap: 100px; /* 100px spacing between items */
+    justify-items: center; /* Center images within each grid cell */
+    padding: 0;
+}
+
+.gallery-item {
+    max-width: 200px;
+    max-height: 200px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+    .gallery-item:hover {
+        transform: scale(1.05); /* Slight scale on hover */
+    }
+
+/* Default style for #coolstuff */
+#coolstuff {
+    padding: 20px;
+    background-color: blue; /* Start color */
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    transition: background-color 1s ease; /* Smooth color transition */
+}
+
+    #coolstuff h2, #coolstuff p {
+        margin: 0;
+    }
+
+    /* Optionally, add a hover effect if you want to add more interactivity */
+    #coolstuff:hover {
+        cursor: pointer;
+    }
